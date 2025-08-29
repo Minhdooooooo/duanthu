@@ -1,0 +1,5 @@
+{
+  "exec": "node index.js",
+  "watch": ["backend/*", "public/*"],
+  "ext": "js, html, css, json"
+}
